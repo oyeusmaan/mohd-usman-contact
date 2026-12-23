@@ -12,14 +12,15 @@ body{margin:0;background:#f2f6f3;color:var(--ink);font-family:Inter,ui-sans-seri
 .card{width:min(100%,480px);background:#fff;border:1px solid #e7eee9;border-radius:26px;overflow:hidden;box-shadow:0 18px 55px rgba(11,55,31,.11)}
 .hero{padding:30px 28px 25px;background:linear-gradient(135deg,#fff 0%,#f5faf6 68%,#e6f3e9 100%);position:relative}
 .hero:after{content:"";position:absolute;width:190px;height:190px;border:25px solid rgba(8,116,61,.08);border-radius:50%;right:-75px;top:-95px}
-.brand{font-size:30px;font-weight:850;letter-spacing:-2px;color:#050505;line-height:1}
+.brand{display:inline-flex;align-items:center;background:#050505;border-radius:10px;padding:8px 13px;position:relative;z-index:1}
+.brand img{display:block;width:112px;height:auto}
 .company{font-size:11px;letter-spacing:.055em;color:var(--green);font-weight:750;margin-top:9px}
-.identity{display:flex;align-items:center;gap:15px;margin-top:30px;position:relative;z-index:1}
-.avatar{width:68px;height:68px;border-radius:19px;background:linear-gradient(145deg,#0b8748,#064b2c);display:grid;place-items:center;color:#fff;font-size:23px;font-weight:800;box-shadow:0 7px 18px rgba(8,116,61,.2)}
+.identity{display:flex;align-items:center;gap:15px;margin-top:25px;position:relative;z-index:1}
+.avatar{width:82px;height:82px;border-radius:50%;object-fit:cover;object-position:center 30%;border:3px solid #fff;box-shadow:0 5px 16px rgba(8,75,44,.18);flex:0 0 auto}
 h1{font-size:25px;line-height:1.1;margin:0 0 6px;letter-spacing:-.6px}
 .role{font-size:14px;color:#4e5c53;font-weight:600}
 .region{font-size:12px;color:var(--muted);margin-top:4px}
-.intro{font-size:14px;line-height:1.65;color:#4e5b52;margin:22px 0 0;max-width:390px}
+.intro{font-size:14px;line-height:1.65;color:#4e5b52;margin:20px 0 0;max-width:390px}
 .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:22px 24px 8px}
 a.action{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-radius:13px;padding:13px 12px;font-size:13px;font-weight:700;border:1px solid var(--line);color:var(--deep);background:#fff}
 a.action.primary{background:var(--green);color:#fff;border-color:var(--green)}
@@ -37,17 +38,17 @@ a.action.primary{background:var(--green);color:#fff;border-color:var(--green)}
 <body>
 <main class="card">
   <section class="hero">
-    <div class="brand">oppo</div>
+    <div class="brand"><img src="oppo-logo-white.png" alt="OPPO"></div>
     <div class="company">GONG CHENG COMMUNICATIONS PVT. LTD.</div>
     <div class="identity">
-      <div class="avatar" aria-hidden="true">MU</div>
+      <img class="avatar" src="mohd-usman.jpg" alt="Mohd Usman">
       <div>
         <h1>Mohd Usman</h1>
         <div class="role">Showroom Manager</div>
         <div class="region">Delhi Region</div>
       </div>
     </div>
-    <p class="intro">I represent OPPO in Delhi, helping customers explore the right technology through product guidance and thoughtful in-store experiences.</p>
+    <p class="intro">Representing OPPO, connecting people with technology and creating meaningful customer experiences.</p>
   </section>
   <section class="actions">
     <a class="action primary" href="Mohd-Usman.vcf" download>＋ Save Contact</a>
@@ -57,7 +58,7 @@ a.action.primary{background:var(--green);color:#fff;border-color:var(--green)}
     <a class="item" href="tel:+917906850005"><span class="icon">☎</span><span class="meta"><div class="label">Mobile</div><div class="value">+91 79068 50005</div></span></a>
     <a class="item" href="mailto:mohd.usman@oppo-aeddl.in"><span class="icon">✉</span><span class="meta"><div class="label">Email</div><div class="value">mohd.usman@oppo-aeddl.in</div></span></a>
     <a class="item" href="https://linkedin.com/in/oyeusmaan" target="_blank" rel="noopener"><span class="icon">in</span><span class="meta"><div class="label">LinkedIn</div><div class="value">linkedin.com/in/oyeusmaan</div></span></a>
-    <a class="item" href="https://instagram.com/oyeusmaan_1" target="_blank" rel="noopener"><span class="icon">◎</span><span class="meta"><div class="label">Instagram</div><div class="value">@oyeusmaan_1</div></span></a>
+    <a class="item" href="https://instagram.com/oppodelhi.official" target="_blank" rel="noopener"><span class="icon">◎</span><span class="meta"><div class="label">Instagram</div><div class="value">@oppodelhi.official</div></span></a>
   </section>
   <div class="footer">A better connection starts with a conversation.</div>
 </main>
